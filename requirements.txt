@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+pydantic
+python-dotenv
+requests
+jinja2
+pytest
