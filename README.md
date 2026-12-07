@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-Powered Business Reporting Pipeline
 
 An automated business reporting system that processes
@@ -32,3 +33,7 @@ business insights.
 ## Project Status
 
 Currently under development.
+=======
+# AI-Business-Reporting-Pipeline
+AI-Powered Business Reporting Pipeline, geleneksel veri analizi ve raporlama süreçlerini LLM ve otomasyon teknolojileriyle birleştiren modüler bir iş zekâsı sistemidir.
+>>>>>>> e91d89c0d7051e4f0d76082102838406bd24df5a
